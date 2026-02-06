@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Wahab Mughal | Software Engineer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/4e3f2c9f7a.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+<!-- Top Header -->
+<div class="top-bar">
+    <div class="social-icons">
+        <a href="#"><i class="fab fa-github"></i></a>
+        <a href="#"><i class="fab fa-linkedin"></i></a>
+        <a href="#"><i class="fas fa-envelope"></i></a>
+    </div>
+    
+</div>
+
+<!-- Navigation -->
+<nav>
+    <div class="logo">Wahab Mughal</div>
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#stats">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- Hero -->
+<header class="hero">
+    <div class="hero-left">
+        <h1>Wahab Mughal</h1>
+        <h2 class="typing"></h2>
+        <p>
+            Passionate Software Engineer specializing in Full Stack Development,
+            scalable web applications, and AI-powered systems.
+        </p>
+        <div class="hero-buttons">
+            <a href="#projects" class="primary-btn">View Projects</a>
+            <a href="#contact" class="secondary-btn">Hire Me</a>
+        </div>
+    </div>
+
+    <div class="hero-right">
+        <img src="F:\iphone 12pro\19974343-AAA0-409A-8C8C-CEC05D1406DA.jpeg" alt="Profile Image">
+    </div>
+</header>
+
+<!-- Stats Section -->
+<section id="stats" class="stats">
+    <div class="stat-box">
+        <h3>10+</h3>
+        <p>Technologies</p>
+    </div>
+    <div class="stat-box">
+        <h3>5+</h3>
+        <p>Major Projects</p>
+    </div>
+    <div class="stat-box">
+        <h3>2+</h3>
+        <p>Years Coding</p>
+    </div>
+</section>
+
+<!-- About -->
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        
+I am a dedicated Software Engineering student with a strong foundation in
+full-stack development and modern software architecture. I specialize in
+building scalable web applications using React, ASP.NET Core, and SQL Server,
+with a focus on writing clean, maintainable, and efficient code.
+
+My academic and project experience has allowed me to work on real-world
+solutions such as management systems, intelligent IoT-based devices,
+and data-driven dashboards. I enjoy solving complex problems and turning
+ideas into practical, high-performance applications.
+
+Beyond development, I continuously improve my skills by exploring
+cloud technologies, data engineering concepts, and AI-powered systems.
+My goal is to contribute to innovative teams where I can build impactful
+software solutions and grow as a professional engineer.
+
+    </p>
+</section>
+
+<!-- Projects -->
+<section id="projects">
+    <h2>Featured Projects</h2>
+
+    <div class="project-card">
+        <h3>Gym Management System</h3>
+        <p>Full-stack system with authentication, dashboards, and database management.</p>
+        
+    </div>
+
+    <div class="project-card">
+        <h3>Smart Bionic Arm</h3>
+        <p>AI-powered IoT-based arm using motion sensors and ML-based gesture recognition.</p>
+        
+    </div>
+    <div class="project-card">
+    <h3>Data Analytics Dashboard</h3>
+    <p>
+        Interactive dashboard built using React and SQL Server 
+        to visualize business insights, performance metrics, 
+        and real-time reporting for decision-making.
+    </p>
+</div>
+
+</section>
+
+<!-- Skills -->
+<section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="skills-grid">
+        <div>Java</div>
+        <div>Python</div>
+        <div>React</div>
+        <div>ASP.NET Core</div>
+        <div>SQL Server</div>
+        <div>JavaScript</div>
+        <div>Git</div>
+        <div>HTML/CSS</div>
+    </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: wahabmughal3132@gmail.com</p>
+    <p>Phone: 03174695363</p>
+    <p>GitHub:Madmughal</p>
+    <p>LinkedIn:Wahabmughal</p>
+</section>
+
+<!-- Footer -->
+<footer>
+    <div class="footer-container">
+        <div>
+            <h3>Wahab Mughal</h3>
+            <p>Building scalable digital solutions with modern technologies.</p>
+        </div>
+
+        <div>
+            <h4>Quick Links</h4>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <div>
+            <h4>Connect</h4>
+            <a href="#">LinkedIn</a>
+            <a href="#">GitHub</a>
+        </div>
+    </div>
+    <p class="copyright">© 2026 Wahab Mughal. All Rights Reserved.</p>
+</footer>
+
+<!-- Typing Script -->
+<script>
+const text = ["Full Stack Developer", "AI Enthusiast", "Software Engineer"];
+let count = 0;
+let index = 0;
+let currentText = "";
+let letter = "";
+
+(function type() {
+    if (count === text.length) {
+        count = 0;
+    }
+    currentText = text[count];
+    letter = currentText.slice(0, ++index);
+
+    document.querySelector(".typing").textContent = letter;
+    if (letter.length === currentText.length) {
+        count++;
+        index = 0;
+    }
+    setTimeout(type, 150);
+})();
+</script>
+
+</body>
+</html>
